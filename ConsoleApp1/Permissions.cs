@@ -1,0 +1,17 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApp1
+{
+    [Flags]
+    internal enum Permissions
+    {
+        Read = 1,       // 0001             
+        Write = 2,      // 0010
+        Delete = 4,    // 0100
+        Execute = 8      // 1000
+    }
+}
